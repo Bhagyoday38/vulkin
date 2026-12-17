@@ -1,0 +1,10 @@
+weights:
+  cvss: 0.20
+  epss: 0.35
+  kev: 0.30
+  public_exploit: 0.15
+boosters:
+  ransomware: 15
+  exploit_maturity: 20
+kev_criticality_override: true
+patch_now_threshold: 70
